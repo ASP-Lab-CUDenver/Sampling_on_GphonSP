@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the following paper."
+title: "Sampling sets on graphs from a graphon"
+type: software
+authors:
+  - family-names: Parada-Mayorga
+    given-names: Alejandro
+  - family-names: Ribeiro
+    given-names: Alejandro
+preferred-citation:
+  type: article
+  title: "Sampling and Uniqueness Sets in Graphon Signal Processing"
+  authors:
+    - family-names: Parada-Mayorga
+      given-names: Alejandro
+    - family-names: Ribeiro
+      given-names: Alejandro
+  journal: "IEEE Transactions on Signal Processing"
+  volume: 73
+  start: 2480
+  end: 2495
+  year: 2025
+  doi: 10.1109/TSP.2025.3577112
